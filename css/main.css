@@ -1,0 +1,19 @@
+h1{
+    color: #ff0066;
+    font-size: 50px;
+    text-shadow: 8px 8px 8px gray;
+}
+button{
+    background-color: #003cff;
+    width: 180px;
+    padding: 20px;
+    margin-left: 40px;
+    border-radius: 10px;
+}
+button:hover{
+    background-color: aqua;
+}
+img{
+    width:350px;
+    height: 200px;
+}
